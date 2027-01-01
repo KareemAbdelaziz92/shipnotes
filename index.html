@@ -4,7 +4,7 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>ShipNotes — Release notes your customers actually read</title>
-<meta name="description" content="ShipNotes turns your merged GitHub pull requests into customer-friendly release notes and publishes them on a hosted changelog page, an in-app What's New widget, and subscriber emails. Automatically.">
+<meta name="description" content="Try the free ShipNotes release notes generator. Paste GitHub pull requests into an editable Markdown draft; request a team pilot for future automation.">
 <style>
   :root{
     --ink:#0f172a; --muted:#475569; --line:#e2e8f0; --bg:#ffffff; --soft:#f8fafc;
@@ -59,7 +59,7 @@
   .faq p{color:var(--muted); font-size:15.5px;}
   footer{border-top:1px solid var(--line); padding:30px 0; text-align:center; color:var(--muted); font-size:14px;}
   @media (max-width:760px){
-    h1{font-size:36px;} .ba,.steps,.feats{grid-template-columns:1fr;}
+    h1{font-size:36px;} .ba,.steps,.feats{grid-template-columns:1fr;} .nav{flex-wrap:wrap;gap:8px;} .nav a{margin:0 10px 0 0;} .hero{padding-top:44px;}
   }
 </style>
 </head>
@@ -68,6 +68,7 @@
   <div class="wrap nav">
     <div class="logo">Ship<span>Notes</span></div>
     <div>
+      <a href="generator.html">Free Generator</a>
       <a href="#how">How it works</a>
       <a href="#pricing">Pricing</a>
       <a href="#faq">FAQ</a>
@@ -76,9 +77,10 @@
 </header>
 
 <div class="wrap hero">
-  <div class="badge">Now boarding the private beta</div>
+  <div class="badge">Free generator now available · Private beta</div>
   <h1>Release notes your customers <em>actually read</em> — written automatically from GitHub</h1>
-  <p class="sub">Your developers ship. ShipNotes turns their merged pull requests into clear, customer-friendly release notes and publishes them everywhere your users look. No writing sessions. No forgotten changelogs.</p>
+  <p class="sub">Your developers ship. Try our free draft generator now. Join our private beta to help shape automated, customer-friendly release notes.</p>
+  <p style="margin:0 0 24px"><a href="generator.html" style="display:inline-block;background:#4f46e5;color:white;padding:14px 24px;border-radius:12px;font-weight:700;text-decoration:none">Try the free release notes generator →</a><br><small style="color:#475569">No signup required. Paste your PR titles and draft notes instantly.</small></p>
   <form class="cta-form" action="https://api.web3forms.com/submit" method="POST">
     <input type="hidden" name="access_key" value="461bb828-e3f5-4b2d-a6e5-f8beaeff8bf0">
     <input type="hidden" name="subject" value="New ShipNotes waitlist signup">
@@ -120,8 +122,8 @@
 
 <section id="how">
   <div class="wrap">
-    <h2>How it works</h2>
-    <p class="lead">Set up once, in about five minutes. Then every release announces itself.</p>
+    <h2>Planned team pilot workflow</h2>
+    <p class="lead">The automated workflow below is planned for the private beta, not enabled in the free generator.</p>
     <div class="steps">
       <div class="step">
         <div class="n">1</div>
@@ -144,7 +146,7 @@
 
 <section style="padding-top:0;">
   <div class="wrap">
-    <h2>Everything a changelog should be</h2>
+    <h2>Planned beta features</h2>
     <p class="lead">The polish of an enterprise tool, at an indie price.</p>
     <div class="feats">
       <div class="feat"><b>✓</b><div><strong>Hosted changelog page</strong> — your branding, your domain, zero maintenance.</div></div>
